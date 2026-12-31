@@ -1,0 +1,4 @@
+<script>export default { onLaunch() {} };</script>
+<style>
+page{background:#f5f6f4;color:#28342e;font-size:28rpx;font-family:system-ui,-apple-system,sans-serif}button{font-size:28rpx}button::after{border:0}.primary{background:#315d4b!important;color:white!important;border-radius:10rpx}.muted{color:#829087}.card{background:white;border:1rpx solid #e8ece8;border-radius:14rpx;padding:28rpx;margin:20rpx 0}.title{font-size:32rpx;font-weight:600;color:#293830}.row{display:flex;align-items:center;justify-content:space-between;gap:20rpx}.sub{font-size:24rpx;color:#818d85;margin-top:14rpx;line-height:1.8}.price{font-size:36rpx;font-weight:600;color:#856637}.section{padding:30rpx}.empty{text-align:center;color:#929d96;padding:100rpx 0}.button-row{display:flex;gap:16rpx;margin-top:24rpx}.button-row button{flex:1;padding:0 12rpx}
+</style>

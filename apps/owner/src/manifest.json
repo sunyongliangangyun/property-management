@@ -1,0 +1,4 @@
+{
+ "name":"栖云物业","appid":"","description":"物业收费业主服务","versionName":"0.1.0","versionCode":"100",
+ "vueVersion":"3","mp-weixin":{"appid":"","setting":{"urlCheck":true}},"mp-alipay":{"appid":""}
+}

@@ -1,0 +1,6 @@
+{
+ "name":"@property/owner","private":true,"version":"0.1.0",
+ "scripts":{"dev:weixin":"uni -p mp-weixin","build:weixin":"uni build -p mp-weixin","build:alipay":"uni build -p mp-alipay"},
+ "dependencies":{"@dcloudio/uni-app":"3.0.0-alpha-5030720261117001","@dcloudio/uni-components":"3.0.0-alpha-5030720261117001","@dcloudio/uni-mp-weixin":"3.0.0-alpha-5030720261117001","@dcloudio/uni-mp-alipay":"3.0.0-alpha-5030720261117001","vue":"^3.5.24"},
+ "devDependencies":{"@dcloudio/types":"3.4.31","@dcloudio/vite-plugin-uni":"3.0.0-alpha-5030720261117001","vite":"5.2.8"}
+}
